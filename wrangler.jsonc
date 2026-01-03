@@ -1,0 +1,25 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "routes": [
+    {
+      "pattern": "turbonexustechnology.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "*.turbonexustechnology.com/*",
+      "zone_name": "turbonexustechnology.com"
+    }
+  ],
+  "name": "testweb",
+  "main": "worker.js",
+  "compatibility_date": "2025-11-15",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./public"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
+
